@@ -102,3 +102,10 @@ http://127.0.0.1:5000
 ## Author
 
 IT Student | Aspiring Software Engineer
+## Application Screenshots
+
+### Home Page
+![AI Study Assistant Home Page](screenshots/home.png)
+
+### PDF Upload and AI Question Answering
+![PDF Upload and AI Answer](screenshots/question-answer.png)
