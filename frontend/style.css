@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #ffffff;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.header h1 {
+    color: #4936a5;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #666;
+    font-size: 15px;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+}
+
+.upload-section,
+.chat-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    font-size: 20px;
+    color: #4936a5;
+    margin-bottom: 12px;
+}
+
+.upload-section p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+input[type="file"] {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #4936a5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #35267f;
+}
+
+#uploadBtn {
+    width: 100%;
+}
+
+#uploadStatus {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.chat-box {
+    height: 350px;
+    overflow-y: auto;
+    background: #f8f8fc;
+    border: 1px solid #e5e5ef;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.welcome-message {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.question-area {
+    display: flex;
+    gap: 10px;
+}
+
+#questionInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+#questionInput:focus {
+    border-color: #4936a5;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}
